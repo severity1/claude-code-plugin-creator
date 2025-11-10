@@ -1,0 +1,13 @@
+{
+  "name": "plugin-creator",
+  "version": "0.1.0",
+  "description": "Tools and guidance for creating Claude Code plugins",
+  "author": {
+    "name": "severity1"
+  },
+  "repository": "https://github.com/severity1/claude-code-plugin-creator",
+  "license": "MIT",
+  "skills": [
+    "./skills/plugin-creator/SKILL.md"
+  ]
+}
